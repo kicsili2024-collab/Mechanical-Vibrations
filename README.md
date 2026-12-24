@@ -9,12 +9,6 @@
 配套教材：《机械振动基础》（第2版）  
 Companion Textbook: *Fundamentals of Mechanical Vibrations*, 2nd Edition
 
-教材主编：胡海岩  
-Editor-in-Chief: Prof. Haiyan Hu
-
-交互平台设计：张丽  
-Interactive Platform Design: Prof. Li Zhang
-
 </div>
 
 ---
