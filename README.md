@@ -18,7 +18,17 @@ Interactive Platform Design: Prof. Li Zhang
 </div>
 
 ---
+<div align="center">
 
+<img src="./beam-modes.gif" width="100%" alt="First three vibration modes of a simply supported beam">
+
+简支梁的前三阶固有振型
+
+*First Three Natural Modes of a Simply Supported Beam*
+
+</div>
+
+---
 ## 平台简介 | Overview
 
 本平台面向高等学校机械振动相关课程的课堂教学与自主学习，配合《机械振动基础》（第2版）教材，通过物理模型、运动动画、数学表达、参数探索及虚拟实验，帮助学习者建立对振动现象的物理直觉，理解不同振动系统之间的内在联系。
